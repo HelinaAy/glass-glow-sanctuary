@@ -2,6 +2,8 @@
 
 A modern React starter template built with Vite, TypeScript, Tailwind CSS, and shadcn/ui components.
 
+Live Demo : https://03a5afb7.mydala.app
+
 ## 🚀 Features
 
 - ⚡️ **Vite** - Fast build tool and development server
